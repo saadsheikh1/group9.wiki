@@ -14,7 +14,7 @@ Purpose: _To give our users simplicity when deciding what they would want to coo
 
 Keep Improving: _Building a service that is always evolving, effortless to use, engaging, and aesthetically pleasing._
 
-Acknowledging User Feedback: _Listening to our user feedback and building features that would further bolster our success and growth as a company 
+Acknowledging User Feedback: _Listening to our user feedback and building features that would further bolster our success and growth as a company_ 
 
 Embracing Transparency: _Being authentic and unique. Transparency in our intentions, success, and failures._
 
