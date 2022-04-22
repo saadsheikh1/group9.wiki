@@ -7,7 +7,8 @@ As we take into account the labor required to maintain these systems, we underst
 ## Ingredient Sustainability. 
 Grow fewer vegetables and fruits to enrich the soil for future generations and prevent from leaving the earth depleted of its natural nutrients.
 
-## Local Growth. Support Local farmers and promote their fresh fruits and vegetables seasonally. This means that we will promote ingredients and recipes.
+## Local Growth. 
+Support Local farmers and promote their fresh fruits and vegetables seasonally. This means that we will promote ingredients and recipes.
 
 ## Pay Farmers and Farm Workers Well. 
 We want our ingredients to be fresh and ready for our customers to use in their recipes. To do this we want to ensure that our farmers are being treated in the same manner we treat our respected followers. We believe that a happy farmer is extremely beneficial for getting a world-class product locally. 
