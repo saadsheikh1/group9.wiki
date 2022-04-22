@@ -1,4 +1,5 @@
 Bryan Arzate Hernandez is one of the founders of The Cooking Company. Ever since he was little, Bryan loved going to see her grandma at work making food for people. This made him want to be a chef just like her grandma. Bryan started to gain experience from working in juice places and sandwich shops. He loves putting his best in making food for people. 
+https://user-images.githubusercontent.com/26024043/164581943-03119076-e605-4f51-a56f-60a26bbb5c9b.png
 
 Jennifer Amezquita  is one of the founders of The Cooking Corporation . She loves the challenge of cooking for folks who’ve made commitments to eat for their health and believes that it is one of the most earnest motivations for exercising creativity in the kitchen.In fact, she began her career as a chef and cooked weekly meals for her clients at Culinary foundations.Developing the  Cooking Company changed her life because now she is able to share all her amazing recipes with others and provide access to an  easy and delicious recipe for customers to cook at home. 
 
