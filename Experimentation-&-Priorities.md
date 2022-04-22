@@ -1,6 +1,6 @@
 ## Objective: Increase user base
 **Key Results:** More consumers 
-**Key Result Achieved: **
+**Key Result Achieved:**
 > Increase per day views to 1,000
 
 > Total monthly uniques 5,000
