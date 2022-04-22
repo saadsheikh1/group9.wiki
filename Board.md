@@ -1,0 +1,9 @@
+Jennifer Broutin Farah 
+Jennifer Brouting Farah is the founder and CEO of Sproutsio. She strives to increase sustainability of urban systems and modernize food production. Her innovative technologies redesign how consumers interact with food. Sproutsio offers an automated indoor growing system that allows people to grow vegetables year round. Customers are able to personalize their produce based on their flavor preferences and they can manage their vegetables’ growth through the app. We believe that Farah shares our same vision on sustainability and wanted her to join our team to redesign how we as a company and our consumers can take sustainability into our own hands.
+Daniel Beckman
+Daniel Beckmann is the Co-Founder and CEO of Foodshed.io which was launched in January of 2018. This is an app that is specificly made for local food distribution to be  more efficient. It uses technology to connect producers with wholesale markets and in fact allows several institutions such as restaurants to have access to local products and orders from farmers.Daniel has the same vision as us in helping farmers, buyers and consumers benefit from a more localized economy which is why we believe daniel would be a great fit for out cooking company.
+
+Marta Antonelli 
+Marta Antonelli is the manager of the Research Programme of the Barilla Center of Food Nutrition (BCFN) Foundation. She is current;y a food and sustainability expert and consultant who expertises in healthy diets and food policies. 
+Prior to her position with the BCFN Foundation, Antonelli worked with organizations such as the Euro-Mediterranean Center on Climate Change, University of Roma Tre, University IUAV of Venice, and the Swiss Federal Institute for Aquatic Science and Technology. In addition to her manager position at BCFN Foundation, she is a Research Fellow at the University of Siena in the Department of Social, Political, and Cognitive Sciences.
+ 
