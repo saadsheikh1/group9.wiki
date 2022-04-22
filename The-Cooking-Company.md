@@ -3,7 +3,7 @@ We are The Cooking Company!
 
 **Long-Term Vision Statement**
 
-Goals: _To provide an easy access recipe book customized based on the user's preferences
+Goals: _To provide an easy access recipe book customized based on the user's preferences_
 
 Inspiration:  _A need for a recipe service when we start cooking in the future_
 
