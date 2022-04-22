@@ -2,6 +2,7 @@ _We observed closely the way Yummly operated their business portal into two cate
 
 ## Objective: Increase user base
 **Key Results:** More consumers 
+
 **Key Result Achieved:**
 > Increase per day views to 1,000
 
@@ -9,6 +10,7 @@ _We observed closely the way Yummly operated their business portal into two cate
 
 **Objective: Focus on Recipe Satisfaction and Testing**
 **Key Results:**Allow only the best recipes on our platform
+
 **Key Results Achieved:**
 > Have over 50% of our recipes tested by our team by the end of Quarter 1 
 
@@ -18,6 +20,7 @@ _We observed closely the way Yummly operated their business portal into two cate
 
 ## Objective: Increase Net Promoter Score
 **Key Results:** Give us an indication of how our services are doing
+
 **Key Results Achieved:**
 > Increase Net Promoter Score from 0 to 50
 
@@ -27,6 +30,7 @@ _We observed closely the way Yummly operated their business portal into two cate
 
 ## Objective: Gather Original Recipes 
 **Key Results:** Create buzz and allure to our recipes
+
 **Key Results Achieved:**
 > Have a special symbol to differentiate our recipes from others
 
@@ -34,6 +38,7 @@ _We observed closely the way Yummly operated their business portal into two cate
 
 ## Objective: Create a Mobile Application
 **Key Results:** Have our users connected in more ways than one
+
 **Key Results Achieved:**
 > Implement a design framework for IOS and Android by Q1
 
