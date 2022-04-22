@@ -1,12 +1,12 @@
 ## Partnering with grocery delivery companies such as Instacart, Shipt
-**InstaCart Official Site** [https://www.instacart.com](https://www.instacart.com) 
+**InstaCart Official Site**  [https://www.instacart.com](https://www.instacart.com) 
 
-**Shipt Official Site** [https://www.shipt.com/](https://www.shipt.com/) 
+**Shipt Official Site**  [https://www.shipt.com/](https://www.shipt.com/) 
 
 ## Earn a Venture Capital from AgFunder
 **AgFunder:** They would be interested in investing in our company because we are both based in Silicon Valley and are up and coming entrepreneurs who are looking to make our mark on the culinary industry
 
-AgFunder Official Site [https://agfunder.com/](https://agfunder.com/)
+**AgFunder Official Site** [https://agfunder.com/](https://agfunder.com/)
 
 ## Promotional Deals 
 We will use promotional deals to help with encouraging customers to use our service more, such as discounts for having their groceries delivered. 
