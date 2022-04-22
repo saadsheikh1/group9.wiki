@@ -10,7 +10,7 @@ Inspiration:  _A need for a recipe service when we start cooking in the future_
 
 Purpose: _To give our users simplicity when deciding what they would want to cook when they want to cook it for any occasion._
 
-##**Values:**
+## **Values:**
 
 Keep Improving: _Building a service that is always evolving, effortless to use, engaging, and aesthetically pleasing._
 
