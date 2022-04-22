@@ -1,5 +1,6 @@
 ## Objective: Increase user base
 **Key Results:** More consumers 
+
 **Key Result Achieved:**
 > Increase per day views to 1,000
 
@@ -9,6 +10,7 @@ _Create a shareable cookbook that takes our users and other users from different
 
 ## Objective: Focus on Recipe Satisfaction and Testing
 **Key Results:** Allow only the best recipes on our platform
+
 **Key Results Achieved:**
 > Have over 50% of our recipes tested by our team by the end of Quarter 1 
 
@@ -20,6 +22,7 @@ _Create a test team to go through our recipes in our database and filter out the
 
 ## Objective: Increase Net Promoter Score
 **Key Results:** Give us an indication of how our services are doing
+
 **Key Results Achieved:**
 > Increase Net Promoter Score from 0 to 50
 
@@ -31,6 +34,7 @@ _Create a feature after every completed recipe to display the satisfaction level
 
 ## Objective: Gather Original Recipes 
 **Key Results:** Create buzz and allure to our recipes
+
 **Key Results Achieved:**
 > Have a special symbol to differentiate our recipes from others
 
@@ -40,6 +44,7 @@ _Gather new recipes that will add uniqueness with popular ingredients based on s
 
 ## Objective: Create a Mobile Application
 **Key Results:** Have our users connected in more ways than one
+
 **Key Results Achieved:**
 > Implement a design framework for IOS and Android by Q1
 
