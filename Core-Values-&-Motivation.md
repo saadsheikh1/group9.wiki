@@ -1,4 +1,4 @@
-Core Values:
+### Core Values### :
 Passion - We strive to fuel a united passion together to inspire creativity and enjoyment through the culinary aspects of our daily lives. 
 Constant Improvement - Our company aims for constant improvement in customer satisfaction and our match-making systems.  Diversity - Our company strives for cultural diversity as we explore past our comfort zones into new areas of interests, creating an unified, open community.
 Simplicity - Our company values creating a beneficial service to people of all ages, placing simplicity at the forefront to our functionality.
