@@ -22,4 +22,5 @@ We as a company are committed to a work environment in which all individuals are
 ## Food safety. 
 Most people don't realize it, but Improper storing and labeling of food items can lead to serious injury or worse due to food poisoning, allergic reactions, etc. We want our customers to be safe and not come across this issue. It is part of our policy to promote ingredients, and proper labels of food items in order to maintain our customers' safety.
 
-## Transparency. The whole point is to be transparent with our IA technology with the public and acknowledge them if there is any misunderstanding with our product/ recipes. Most importantly, we will assure you that our recipes are safe by allowing the public to read other consumers' reviews.
+## Transparency. 
+The whole point is to be transparent with our IA technology with the public and acknowledge them if there is any misunderstanding with our product/ recipes. Most importantly, we will assure you that our recipes are safe by allowing the public to read other consumers' reviews.
