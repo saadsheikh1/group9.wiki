@@ -1,6 +1,4 @@
-# **About us:**
-
-# We are The Cooking Company!
+# **About us:** We are The Cooking Company!
 
 ## **Long-Term Vision Statement**
 
