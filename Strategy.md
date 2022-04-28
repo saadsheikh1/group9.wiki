@@ -8,7 +8,8 @@ _We observed closely the way Yummly operated their business portal into two cate
 
 > Total monthly uniques 5,000
 
-##Objective: Focus on Recipe Satisfaction and Testing
+## Objective: Focus on Recipe Satisfaction and Testing
+
 **Key Results:**Allow only the best recipes on our platform
 
 **Key Results Achieved:**
