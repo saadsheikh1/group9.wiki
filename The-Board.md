@@ -5,5 +5,5 @@ Daniel Beckmann is the Co-Founder and CEO of Foodshed.io which was launched in J
 
 ### Marta Antonelli 
 Marta Antonelli is the manager of the Research Programme of the Barilla Center of Food Nutrition (BCFN) Foundation. She is currently a food and sustainability expert and consultant who expertises in healthy diets and food policies. 
-Prior to her position with the BCFN Foundation, Antonelli worked with organizations such as the Euro-Mediterranean Center on Climate Change, the University of Roma Tre, the University IUAV of Venice, and the Swiss Federal Institute for Aquatic Science and Technology. In addition to her manager position at BCFN Foundation, she is a Research Fellow at the University of Siena in the Department of Social, Political, and Cognitive Sciences.
+Prior to her position with the BCFN Foundation, Marta worked with organizations such as the Euro-Mediterranean Center on Climate Change, the University of Roma Tre, the University IUAV of Venice, and the Swiss Federal Institute for Aquatic Science and Technology. In addition to her manager position at BCFN Foundation, she is a researcher at the University of Siena in the Department of Social, Political, and Cognitive Sciences.
  
