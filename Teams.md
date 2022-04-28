@@ -2,7 +2,7 @@
 
 ![](https://user-images.githubusercontent.com/26024043/164581943-03119076-e605-4f51-a56f-60a26bbb5c9b.png)
 
-**Jennifer Amezquita**  _is one of the founders of The Cooking Corporation. She loves the challenge of cooking for folks who’ve made commitments to eat for their health and believes that it is one of the most earnest motivations for exercising creativity in the kitchen. In fact, she began her career as a chef and cooked weekly meals for her clients at Culinary foundations. Developing the  Cooking Company changed her life because now she is able to share all her amazing recipes with others and provide access to an easy and delicious recipe for customers to cook at home._ 
+**Jennifer Amezquita**  _is one of the founders of The Cooking Company. She loves the challenge of cooking for folks who’ve made commitments to eat for their health and believes that it is one of the most earnest motivations for exercising creativity in the kitchen. In fact, she began her career as a chef and cooked weekly meals for her clients at Culinary foundations. Developing the  Cooking Company changed her life because now she is able to share all her amazing recipes with others and provide access to an easy and delicious recipe for customers to cook at home._ 
 
 ![](https://user-images.githubusercontent.com/26024043/164582002-dfa795ee-c7c6-48e8-a564-7e83c6f47de4.png)
 
