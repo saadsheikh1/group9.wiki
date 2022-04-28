@@ -6,7 +6,7 @@ Goals: _To provide an easy access recipe book customized based on the user's pre
 
 Inspiration:  _A need for a recipe service when we start cooking in the future_
 
-Purpose: _To give our users simplicity when deciding what they would want to cook when they want to cook it for any occasion._
+Purpose: _To give our users simplicity when deciding what and when they want to cook it for any occasion._
 
 ## **Values**
 
