@@ -10,7 +10,7 @@ _We observed closely the way Yummly operated their business portal into two cate
 
 ## Objective: Focus on Recipe Satisfaction and Testing
 
-**Key Results:**Allow only the best recipes on our platform
+**Key Results:** Allow only the best recipes on our platform
 
 **Key Results Achieved:**
 > Have over 50% of our recipes tested by our team by the end of Quarter 1 
