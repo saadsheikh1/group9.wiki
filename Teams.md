@@ -10,6 +10,6 @@
 
 ![](https://user-images.githubusercontent.com/26024043/164582073-445432f6-a227-49c4-9335-82b4b2a1e7a7.png)
 
-**Saad A. Sheikh** _is the founder of The Cooking Company. Prior to starting the cooking company, he was observing the family chef cook all his life and one day decided to make a dish himself and be the one to feed others. The moment he saw their faces light up with delight he knew he had a desire to cook again. Mr. Sheikh wanted to make it his life mission to give the same feeling to beginner cooks and experienced ones alike from recipes he knew would surely impress. He couldn't have gotten here without his team and his vision to build the company into what it is today.
+**Saad A. Sheikh** _is the founder of The Cooking Company. Prior to starting the cooking company, he was observing the family chef cook all his life and one day decided to make a dish himself and be the one to feed others. The moment he saw their faces light up with delight he knew he had a desire to cook again. Mr. Sheikh wanted to make it his life mission to give the same feeling to beginner cooks and experienced ones alike from recipes he knew would surely impress. He couldn't have gotten here without his team and his vision to build the company into what it is today._
 
 ![](https://user-images.githubusercontent.com/26024043/164582123-53fbfaf0-2c81-4cd1-bb32-31ed53b5e79c.png)
