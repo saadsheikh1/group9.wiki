@@ -14,7 +14,7 @@ Support Local farmers and promote their fresh fruits and vegetables seasonally. 
 We want our ingredients to be fresh and ready for our customers to use in their recipes. To do this we want to ensure that our farmers are being treated in the same manner we treat our respected followers. We believe that a happy farmer is extremely beneficial for getting a world-class product locally. 
 
 ## Packaging/Bulk. 
-We offer both varieties of loose ingredients and bulk ingredients based on need and would not want any wasted resources. However, we'd prefer it if a good is sent packaged as it would have a longer shelf life and leads to less food waste.
+We offer both varieties of loose ingredients and bulk ingredients based on need and would not want any wasted resources. However, we'd prefer if a good is sent packaged to extend shelf life and help lead to less food waste.
 
 ## Discrimination and harassment. 
 We as a company are committed to a work environment in which all individuals are treated with respect and dignity.  We do not condone prohibited practices, including harassment and discrimination in our workspace. 
