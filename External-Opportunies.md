@@ -14,5 +14,5 @@ _We will use promotional deals to help with encouraging customers to use our ser
 ## Co-develop our brand kitchenware with Le Creuset
 **Le Creuset® Official Site** [https://www.lecreuset.com/](https://www.lecreuset.com/)
 
-_A giveaway of 500$ monthly to 10 users that are subscribed to our program _
+_A giveaway of 500$ monthly to 10 users that are subscribed to our program_
 
