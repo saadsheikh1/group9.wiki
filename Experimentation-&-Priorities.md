@@ -1,4 +1,7 @@
 ## Objective: Increase user base
+
+_Create a shareable cookbook that takes our users and other users from different platforms and connects them to form a larger network of recipe databases and users._
+
 **Key Results:** More consumers 
 
 **Key Result Achieved:**
@@ -6,9 +9,11 @@
 
 > Total monthly uniques 5,000
 
-_Create a shareable cookbook that takes our users and other users from different platforms and connects them to form a larger network of recipe databases and users._
 
 ## Objective: Focus on Recipe Satisfaction and Testing
+
+_Create a test team to go through our recipes in our database and filter out the good from the bad. Take user rating into consideration using Trustpilot as a tool._
+
 **Key Results:** Allow only the best recipes on our platform
 
 **Key Results Achieved:**
@@ -18,9 +23,11 @@ _Create a shareable cookbook that takes our users and other users from different
 
 > Have 100% of our recipes tested by our team by the end of Q3
 
-_Create a test team to go through our recipes in our database and filter out the good from the bad. Take user rating into consideration using Trustpilot as a tool._
 
 ## Objective: Increase Net Promoter Score
+
+_Create a feature after every completed recipe to display the satisfaction level of the user and how likely they are to recommend friends to the same recipe._
+
 **Key Results:** Give us an indication of how our services are doing
 
 **Key Results Achieved:**
@@ -30,9 +37,11 @@ _Create a test team to go through our recipes in our database and filter out the
 
 > Introduce a feature after every completed recipe to display satisfaction level
 
-_Create a feature after every completed recipe to display the satisfaction level of the user and how likely they are to recommend friends to the same recipe._
 
-## Objective: Gather Original Recipes 
+## Objective: Gather Original Recipes
+
+_Gather new recipes that will add uniqueness with popular ingredients based on season and ensure users that the recipe is a Cooking Company favorite._
+ 
 **Key Results:** Create buzz and allure to our recipes
 
 **Key Results Achieved:**
@@ -40,9 +49,11 @@ _Create a feature after every completed recipe to display the satisfaction level
 
 > Have 50 new original recipes out and tested by Q1
 
-_Gather new recipes that will add uniqueness with popular ingredients based on season and ensure users that the recipe is a Cooking Company favorite._
 
 ## Objective: Create a Mobile Application
+
+_Create a team of in-house talented UX/UI designers and backend developers to create a prototype for a mobile application using Zoho Creator which will ensure compatibility testing, debugging, mobile development, software development, and web app development._ 
+
 **Key Results:** Have our users connected in more ways than one
 
 **Key Results Achieved:**
@@ -50,6 +61,5 @@ _Gather new recipes that will add uniqueness with popular ingredients based on s
 
 > Test/Launch by Q2
 
-_Create a team of in-house talented UX/UI designers and backend developers to create a prototype for a mobile application using Zoho Creator which will ensure compatibility testing, debugging, mobile development, software development, and web app development._ 
 
 The OKR we will focus on first will be recipe satisfaction and testing.
