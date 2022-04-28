@@ -9,7 +9,7 @@
 **AgFunder Official Site** [https://agfunder.com/](https://agfunder.com/)
 
 ## Promotional Deals 
-_We will use promotional deals to help with encouraging customers to use our service more, such as discounts for having their groceries delivered. _
+_We will use promotional deals to help with encouraging customers to use our service more, such as discounts for having their groceries delivered._
 
 ## Co-develop our brand kitchenware with Le Creuset
 **Le Creuset® Official Site** [https://www.lecreuset.com/](https://www.lecreuset.com/)
