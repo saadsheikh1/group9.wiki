@@ -1,4 +1,4 @@
-**Bryan Arzate Hernandez** _is one of the founders of The Cooking Company. I am currently studying in the field of Computer Science at East Bay State University. Ever since he was little, Bryan loved going to see her grandma at work making food for people. This made him want to be a chef just like her grandma. Bryan started to gain experience from working in juice places and sandwich shops. He loves putting his best into making food for people._ 
+**Bryan Arzate Hernandez** _is one of the founders of The Cooking Company. He is currently studying in the field of Computer Science at East Bay State University. Ever since he was little, Bryan loved going to see her grandma at work making food for people. This made him want to be a chef just like her grandma. Bryan started to gain experience from working in juice places and sandwich shops. He loves putting his best into making food for people._ 
 
 ![](https://user-images.githubusercontent.com/26024043/164581943-03119076-e605-4f51-a56f-60a26bbb5c9b.png)
 
